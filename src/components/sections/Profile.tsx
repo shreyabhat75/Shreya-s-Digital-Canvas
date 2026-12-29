@@ -122,8 +122,8 @@ export function Beyond() {
         <svg viewBox="0 0 600 180" aria-hidden="true">
           {Array.from({length:24},(_,i) => <path key={i} d={'M-5 115 Q100 '+(50+i*6)+' 201 108 T402 78 T611 '+(112-i*5)}/>)}
         </svg>
-        <h3>Eight years of Carnatic violin</h3>
-        <p>Playing violin taught me to listen for tiny changes in pitch. I wanted a way to hear those differences more clearly when practising between lessons. That idea became Yana Shri.</p>
+        <h3>Eight years of Hindustani music</h3>
+        <p>Studying Hindustani music taught me to listen for subtle changes in pitch. With Yana Shri, I explored how software could help Carnatic violin students hear those differences as they practise.</p>
         <Link to="/projects/yana-shri" className="text-link">Explore Yana Shri<ArrowRight/></Link>
       </article>
       <div className="interests">

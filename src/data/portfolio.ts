@@ -146,7 +146,7 @@ export const projects: Project[] = [
     repository: person.github + '/Yana_Shri',
     screenshot: { base: 'yana-shri', alt: 'Yana Shri Carnatic violin learning platform login screen' },
     technologies: ['React', 'Flask', 'Python', 'FAISS', 'Gemini', 'YIN', 'DTW'],
-    overview: 'Eight years of Carnatic violin training gave me a very specific engineering question. When I practise alone, how can I tell whether I’m holding the right swara for my own tuning?',
+    overview: 'My training in Hindustani music shaped the question behind Yana Shri. How can a Carnatic violin student practising alone tell whether a swara is in tune with their chosen reference pitch?',
     problem: 'Between lessons, students have to judge both pitch and timing on their own. A fixed reference pitch can give misleading feedback when two students tune their instruments differently.',
     solution: 'Calibrate the pitch to the player, identify swaras as they play and compare their performance with a reference. A separate assistant answers questions about music theory.',
     steps: [

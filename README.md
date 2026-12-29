@@ -58,7 +58,7 @@ React, strict TypeScript, Vite, Tailwind CSS, Framer Motion, Lucide React and Re
 
 ## Résumé and privacy
 
-The provided public copy removes the phone number and its separator from the PDF content stream. It retains the original body and ten embedded links. The original personal PDF is outside this repo. The separate conference material is on the website and in Recruiter View. It has not been appended to the source résumé.
+The public résumé omits the phone number and its separator. It retains the original body and all 14 embedded links, including the conference and internship certificates. The original personal PDF is outside this repository.
 
 Before publishing, decide whether to keep the phone-free version, replace it with another approved version or disable it. Anything pushed to a public repository or placed in a hosted public directory can be downloaded, including linked certificates with signatures and document identifiers.
 
