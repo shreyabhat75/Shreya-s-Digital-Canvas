@@ -1,0 +1,8 @@
+{
+  "framework": "vite",
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/projects/:slug", "destination": "/projects/:slug/index.html" },
+    { "source": "/recruiter", "destination": "/recruiter/index.html" }
+  ]
+}

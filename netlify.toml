@@ -1,0 +1,16 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[[redirects]]
+  from = "/projects/:slug"
+  to = "/projects/:slug/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/recruiter"
+  to = "/recruiter/index.html"
+  status = 200
